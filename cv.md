@@ -1,7 +1,6 @@
 # Christopher Walker
 
 Senior Software Developer | Public Sector Digital Services  
-LinkedIn: <https://linkedin.com/in/chrisashwalker>  
 GitHub: <https://github.com/chrisashwalker>
 
 ## Professional Summary
